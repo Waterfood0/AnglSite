@@ -1,0 +1,166 @@
+*{
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    box-sizing: content-box;
+}
+
+
+
+
+
+
+
+
+
+
+.top-block{
+    margin-top:1%;
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+}
+.top-block .hamburger{
+    margin-left: 1rem;
+    max-width: 20%;
+    min-width: 10%;
+    background: black;
+    border-radius: 10px;
+}
+.top-block .name-block .icon{
+    width: 20%;
+    background: black;
+    
+}
+.top-block .name-block .name{
+    width: 80%;
+    background: black;
+}
+.top-block .name-block{
+    gap: 3%;
+    width: 50%;
+}
+.top-block .profile{
+    margin-right: 1rem;
+    max-width: 20%;
+    min-width: 10%;
+    background: black;
+    border-radius: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.main-block{
+    display: block;
+    margin-top: 5%;
+}
+
+.main-block .first-text{
+    width: 35%;
+    height: 1.5rem;
+    display: flex;
+    border-radius: 20px;
+    background: blue;
+    display: flex;
+    gap: 3%;
+    margin-left:5%;
+    align-items: center;
+}
+.main-block .first-text > div{
+    margin-left:10%;
+    max-width: 10px;
+    min-width: 10px;
+    max-height: 10px;
+    min-height: 10px;
+    border-radius: 50%;
+    background: black;
+    
+}
+.main-block .first-text > h1{
+    margin-right:10%;
+    font-size: 3vw;
+    margin: 0px;
+    color: white;
+    
+}
+
+.main-block div > .title-first-text{
+    margin: 0px;
+    margin-left: 5%;
+    
+    text-align: left;
+}
+.main-block div > .title-second-text{
+    margin: 0px;
+    margin-left: 5%;
+    margin-top: 3%;
+    text-align: left;
+}
+.main-block .describe > p{
+    text-align: left;
+    width: 70%;
+    margin: 0px;
+    margin-left: 5%;
+    margin-top: 3%;
+}
+
+
+.main-block .button{
+    background: red;
+    height: 40px;
+    display: flex;
+    width: 40%;
+    margin-left: 5%;
+    border-radius: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.main-block .button > div{
+    background: black;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+}
+.main-block .button > h1{
+    color: white;
+    font-size: 3vh;
+    margin-left: 10%;
+}
+
+
+
+.main-block .three-column-layout{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-block .three-column-layout-first{
+    width: 100px;
+    height: 150px;
+    background: black;
+    margin-left:5%;
+    border-radius: 15px;
+}
+.main-block .three-column-layout-second{
+    width: 100px;
+    height: 150px;
+    background: black;
+    border-radius: 15px;
+}
+.main-block .three-column-layout-third{
+    width: 100px;
+    height: 150px;
+    background: black;
+    margin-right:5%;
+    border-radius: 15px;
+}
