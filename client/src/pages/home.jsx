@@ -44,13 +44,16 @@ export function HomePage() {
         </div>
         
         </div>
-        
+        <div className="block-gr"></div>
       </div>
+      
       <div className="three-column-layout">
           <div className="three-column-layout-first"></div>
           <div className="three-column-layout-second"></div>
           <div className="three-column-layout-third"></div>
         </div>
+      
+      
     
   </>)
 }

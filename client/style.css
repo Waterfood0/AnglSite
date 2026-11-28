@@ -59,14 +59,25 @@ body{
 
 
 
-
+.block-gr{
+    width: 100%;
+    height:50px;
+    
+    background: linear-gradient(
+    to bottom,
+    rgba(255, 246, 242, 0) 0%,    /* Верхний край прозрачный */
+    rgba(255, 246, 242, 1) 40%,   /* Горизонтальная линия по центру — чёткая */
+    rgba(255, 246, 242, 1) 65%,   /* Горизонтальная линия по центру — чёткая */
+    rgba(255, 246, 242, 0) 100%   /* Нижний край прозрачный */
+  );
+}
 
 .main-block{
     display: block;
     margin-top: 10%;
-    background: url('./src/assets/main.svg');
-    background-size: cover;
-    background-position: center;
+    background-image: url('./src/assets/main.svg');
+    background-size: 100% 80%;
+    background-position: right 96%;
     background-repeat: no-repeat;
     
 }
@@ -216,4 +227,24 @@ div  .title-second-text{
     background: black;
     margin-right:5%;
     border-radius: 15px;
+}
+
+@media (min-width: 768px) {
+  
+  /* Сюда пишешь те же классы, но меняешь только то, что должно стать другим на ПК */
+  .main-block {
+    max-width: 1200px;
+    margin: 40px auto 0; /* Центрирует блок на широком экране */
+    background-size: contain;
+    background-position: right center;
+  }
+
+  .describe > p {
+    max-width: 450px; /* Чтобы текст не наезжал на девушку справа */
+  }
+
+  .button {
+    margin-bottom: 60px; /* На ПК не нужен огромный отступ снизу */
+  }
+
 }
