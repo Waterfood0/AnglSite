@@ -4,7 +4,9 @@
     padding: 0px;
     box-sizing: content-box;
 }
-
+body{
+    background: rgb(251, 242, 237);
+}
 
 
 
@@ -24,7 +26,7 @@
     margin-left: 1rem;
     width: 50px;
     
-    background: black;
+    background: rgb(253, 247, 244);
     border-radius: 10px;
 }
 .top-block .name-block .icon{
@@ -43,8 +45,8 @@
 .top-block .profile{
     margin-right: 1rem;
     width: 50px;
+    background: rgb(253, 247, 244);
     
-    background: black;
     border-radius: 25px;
 }
 
@@ -69,7 +71,7 @@
     max-height: 50px;
     display: flex;
     border-radius: 20px;
-    background: blue;
+    background: rgb(252, 213, 205);
     display: flex;
     gap: 3%;
     margin-left:5%;
@@ -89,7 +91,7 @@
   white-space: nowrap;
   font-size: 2vw;
   margin: 0px;
-  color: white;
+  color: rbg(53, 55, 81);
   font-family: Arial; /* Нормальный читаемый шрифт */
   word-spacing: 0.2vw; /* Принудительно расширяет пробелы между словами */
   letter-spacing: 0.15vw;
