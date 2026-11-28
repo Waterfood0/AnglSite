@@ -97,17 +97,38 @@
   transform:scaleY(1.3);
 }
 
-.main-block div > .title-first-text{
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.main-block div  .title-first-text{
+
     margin: 0px;
+    margin-top: 6%;
     margin-left: 5%;
-    
+    font-size: 12.3vw;
     text-align: left;
+    font-weight: 700;
 }
-.main-block div > .title-second-text{
+.main-block div  .title-second-text{
     margin: 0px;
     margin-left: 5%;
     margin-top: 3%;
     text-align: left;
+    margin-top: 7%;
+    font-weight: 700;
+    font-size: 11.5vw;
 }
 .main-block .describe > p{
     text-align: left;
