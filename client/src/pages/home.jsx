@@ -51,7 +51,18 @@ export function HomePage() {
           <div className="three-column-layout-first"></div>
           <div className="three-column-layout-second"></div>
           <div className="three-column-layout-third"></div>
-        </div>
+      </div>
+      <div className="Line">
+        <hr className="line-first"></hr>
+        <h1>LEARN</h1>
+        <h1 className="point">·</h1>
+        <h1>PRACTICE</h1>
+        <h1 className="point">·</h1>
+        <h1>GROW</h1>
+        <hr className="line-second" ></hr>
+      </div>
+      
+      <div className="last-block"></div>
       
       
     
