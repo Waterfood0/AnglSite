@@ -80,6 +80,7 @@ body{
     background-position: right 96%;
     background-repeat: no-repeat;
     
+    
 }
 
 .first-text{
@@ -230,7 +231,7 @@ div  .title-second-text{
     border-radius: 15px;
 }
 .Line{
-    margin-bottom:10%;
+    
     display:flex;
     justify-content: center;
     align-items: center;
@@ -267,7 +268,16 @@ div  .title-second-text{
 }
 
 
-
+.last-block{
+    min-height:100px;
+    width:100%;
+    background-image: url('./src/assets/under.svg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, black 55%);
+  mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, black 55%);
+}
 
 
 
