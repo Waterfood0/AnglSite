@@ -184,6 +184,7 @@ div  .title-second-text{
     gap: 10px;
     margin-bottom: 50%;
     margin-top: 5%;
+    user-select: none;
 }
 .button > div{
     background: black;
