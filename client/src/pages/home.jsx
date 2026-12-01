@@ -1,7 +1,9 @@
 import '../App.css' // или оставь общий App.css
 import image1 from '../assets/main.svg'
+import { HashRouter, useNavigate } from 'react-router-dom'
 
 export function HomePage() {
+  const navigate = useNavigate();
   return (<>
 
       <div className="top-block">
@@ -38,7 +40,8 @@ export function HomePage() {
         <div className="describe">
           <p>Chat, translate and practice with AI. Make English a part of your life.</p>
         </div>
-        <div className="button">
+        
+        <div className="button" onClick={() => navigate('/practice')}>
           <h1>Start Learning</h1>
           <div></div>
         </div>
