@@ -456,7 +456,7 @@ div  .title-second-text{
     padding-left: 3%;
     font-size: 5vw;
     margin:0;
-
+    
 }
 .speaker-input-translate-page-practice{
     background: blue;
@@ -495,38 +495,54 @@ div  .title-second-text{
     color:white;
     text-align: left;
     font-size: 4vw;
+    line-height: 1;
     margin:0;
+    
 }
 .type-translation-output-translate-page-practice{
     color:white;
+    line-height: 1;
     text-align: left;
     font-size: 4vw;
     margin:0;
+    
 }
 .translation-output-translate-page-practice{
     margin-left:5%;
+    
 }
 .word-translation-output-translate-page-practice{
     color:white;
     text-align: left;
     font-size: 6vw;
     margin:0;
+    margin-top:5%;
+    margin-bottom:5%;
     
+
+    line-height: 1;
 }
 .buttons-output-translate-page-practice{
     height:100%;
     width:50%;
     display:flex;
-    justify-content: center;
+    
     align-items: center;
     gap: 2vw;
-    background:white;
 }
 .copy-buttons-output-translate-page-practice{
     height:33%;
-    width:23%;
-    
-    background:black;
+    width:20%;
+    margin-left:auto;
+    background:white;
+    border-radius: 25px;
+}
+.speaker-buttons-output-translate-page-practice{
+    height:33%;
+    width:20%;
+    margin-right:5%;
+    background:white;
+    border-radius: 25px;
 }
 
 
@@ -544,10 +560,37 @@ div  .title-second-text{
     width:90%;
     margin-left: 5%;
     margin-right: 5%;
-    background:black;
+
     flex: 1;
     border-radius: 25px;
     margin-bottom: 3%;
+    display:flex;
+    align-items: center;
+    gap:2%;
+}
+.select-world-button-settings-translate-page-practice{
+    flex:2;
+    background:black;
+    height:100%;
+    border-radius: 25px;
+}
+.select-level-button-settings-translate-page-practice{
+    flex:3;
+    background:black;
+    height:100%;
+    border-radius: 25px;
+}
+.settings-button-settings-translate-page-practice{
+    flex:0 0 10%;
+    background:black;
+    height:100%;
+    border-radius: 25px;
+}
+.speaker-button-settings-translate-page-practice{
+    flex:0 0 10%;
+    background:black;
+    height:100%;
+    border-radius: 25px;
 }
 
 
