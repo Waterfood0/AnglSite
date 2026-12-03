@@ -2,6 +2,59 @@ import '../App.css'
 
 export function PracticePage(){
     return(<>
-    <h1>Hello</h1>
+    <div className="top-block-page-practice">
+        <div className="back-button-page-practice"></div>
+        <div className="chats-title-page-practice"></div>
+        <div className="more-button-page-practice"></div>
+    </div>
+
+
+    <div className="translate-block-page-practice">
+        <div className="title-translate-page-practice">
+            <div className="name-title-translate-page-practice">
+                <div className="icon-name-title-translate-page-practice">
+                    <div></div>
+                </div>
+                <h1>Переводчик</h1>
+            </div>
+            <div className="addword-button-title-translate-page-practice">
+                <div></div>
+                <h1>Добавить</h1>
+            </div>
+        </div>
+        <div className="input-translate-page-practice">
+            <h1>Красивый</h1>
+            <div className="speaker-input-translate-page-practice">
+                <div></div>
+            </div>
+        </div>
+        <div className="output-translate-page-practice">
+            <div className="translation-output-translate-page-practice">
+                <h1 className="transcription-translation-output-translate-page-practice">[eodsdk]</h1>
+                <h1 className="word-translation-output-translate-page-practice">Beautiful</h1>
+                <h1 className="type-translation-output-translate-page-practice">adjective</h1>
+            </div>
+            <div className="buttons-output-translate-page-practice">
+                <div className="copy-buttons-output-translate-page-practice">
+                    <div></div>
+                </div>
+                <div className="speaker-buttons-output-translate-page-practice">
+                    <div></div>
+                </div>
+            </div>
+        </div>
+        <div className="settings-translate-page-practice">
+            <div className="select-world-button-settings-translate-page-practice"></div>
+            <div className="select-level-button-settings-translate-page-practice"></div>
+            <div className="settings-button-settings-translate-page-practice"></div>
+            <div className="speaker-button-settings-translate-page-practice"></div>
+        </div>
+    </div>
+
+
+    <div className="chatai-block-page-practice"></div>
+
+
+    <div className="input-block-page-practice"></div>
     </>);
 }

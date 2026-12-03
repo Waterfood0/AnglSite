@@ -295,6 +295,281 @@ div  .title-second-text{
 
 
 
+/* Page practice*/
+.top-block-page-practice{
+    height:50px;
+    display:flex;
+    align-items: center;
+    gap:10vw;
+    width:90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.more-button-page-practice{
+    background: black;
+    height:100%;
+    width:50px;
+    flex:0 0 50px;
+    flex-shrink: 0;
+    border-radius: 25px;
+}
+.back-button-page-practice{
+    background: black;
+    height:100%;
+    width:50px;
+    flex:0 0 50px;
+    flex-shrink: 0;
+    border-radius: 25px;
+}
+.chats-title-page-practice{
+    background: black;
+    height:100%;
+    
+    flex:2 1 50px;
+}
+.translate-block-page-practice{
+    background: blue;
+    height:65vw;
+    width:90%;
+    border-radius: 25px;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+    padding:0;
+    display:flex;
+    flex-direction: column;
+    gap:1vw;
+}
+.chatai-block-page-practice{
+    background: green;
+    height:80vw;
+    width:90%;
+    margin-top: 5%;
+    border-radius: 25px;
+    margin-left: 5%;
+    margin-right: 5%;
+
+}
+.input-block-page-practice{
+    background: red;
+    height:13vw;
+    width:90%;
+    border-radius: 25px;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+
+}
+
+
+
+
+
+.title-translate-page-practice{
+    height:10%;
+    width:90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 3%;
+    
+    flex: 1;
+    border-radius: 25px;
+    display:flex;
+    align-items: center;
+    
+}
+.name-title-translate-page-practice{
+    height:100%;
+    width: 40%;
+    display:flex;
+    align-items: center;
+    margin-right: auto;
+    border-radius: 25px;
+}
+.name-title-translate-page-practice > h1{
+    color: black;
+    font-size: 4vw;
+    letter-spacing: 0.02vw;
+    margin: 0;
+    padding-left: 2%;
+}
+.addword-button-title-translate-page-practice{
+    background: white;
+    height:100%;
+    width: 30%;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    border-radius: 25px;
+}
+.addword-button-title-translate-page-practice > div{
+    background: black;
+    height:80%;
+    width: 25%;
+    margin-right: auto;
+    margin-left: 5%;
+    border-radius: 25px;
+}
+.addword-button-title-translate-page-practice > h1{
+    color: black;
+    font-size: 3vw;
+    letter-spacing: 0.02vw;
+    margin: 0;
+    padding-right: 5%;
+    
+}
+.icon-name-title-translate-page-practice{
+    background: black;
+    height:100%;
+    width: 30%;
+    border-radius: 25px;;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.input-translate-page-practice{
+    height:10%;
+    width:90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    background:black;
+    flex: 2;
+    border-radius: 15px;
+    display: flex;
+
+}
+.input-translate-page-practice > h1{
+    color:white;
+    padding-top: 3%;
+    padding-left: 3%;
+    font-size: 5vw;
+    margin:0;
+
+}
+.speaker-input-translate-page-practice{
+    background: blue;
+    margin-left: auto;
+    margin-top: auto;
+    height: 70%;
+    width: 15%;
+    border-radius: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.output-translate-page-practice{
+    height:10%;
+    width:90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    background:black;
+    flex: 3;
+    border-radius: 25px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.transcription-translation-output-translate-page-practice{
+    color:white;
+    text-align: left;
+    font-size: 4vw;
+    margin:0;
+}
+.type-translation-output-translate-page-practice{
+    color:white;
+    text-align: left;
+    font-size: 4vw;
+    margin:0;
+}
+.translation-output-translate-page-practice{
+    margin-left:5%;
+}
+.word-translation-output-translate-page-practice{
+    color:white;
+    text-align: left;
+    font-size: 6vw;
+    margin:0;
+    
+}
+.buttons-output-translate-page-practice{
+    height:100%;
+    width:50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    background:white;
+}
+.copy-buttons-output-translate-page-practice{
+    height:33%;
+    width:23%;
+    
+    background:black;
+}
+
+
+
+
+
+
+
+
+
+
+
+.settings-translate-page-practice{
+    height:10%;
+    width:90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    background:black;
+    flex: 1;
+    border-radius: 25px;
+    margin-bottom: 3%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
