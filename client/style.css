@@ -340,6 +340,26 @@ div  .title-second-text{
     flex-direction: column;
     gap:1vw;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .chatai-block-page-practice{
     background: green;
     height:80vw;
@@ -348,19 +368,90 @@ div  .title-second-text{
     border-radius: 25px;
     margin-left: 5%;
     margin-right: 5%;
-
+    overflow-y: auto;
+    display:flex;
+    flex-direction: column;
+    gap: 5%;
 }
+.message{
+    max-width: 75%;
+    padding: 10px 10px;
+    border-radius: 20px;
+}
+.message.ai{
+    align-self: flex-start;
+    background: white;
+}
+.message.user{
+    align-self: flex-end;
+    background: blue;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .input-block-page-practice{
     background: red;
-    height:13vw;
+    height:15vw;
     width:90%;
-    border-radius: 25px;
+    border-radius: 15px;
     margin-left: 5%;
     margin-right: 5%;
     margin-top: 5%;
-
+    display: flex;
+    align-items: center;
+    gap:1vw;
 }
-
+.text-block-input-block-page-practice{
+    flex:6;
+    height:80%;
+    background: black;
+    border-radius:20px;
+    margin-left: 1%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.send-button-input-block-page-practice{
+    flex:1;
+    height:80%;
+    background: black;
+    border-radius: 25px;
+    margin-right: 1%;
+}
+.micro-button-text-block-input-block-page-practice{
+    height:100%;
+    width: 17%;
+    background: white;
+    border-radius: 20px;
+}
+.text-block-input-block-page-practice > h1{
+    color: white;
+    font-size: 3.5vw;
+    word-spacing: 0.5vw;
+    letter-spacing: 0.001vw;
+    padding-left: 3vw;
+    user-select: none;
+}
 
 
 
@@ -464,7 +555,7 @@ div  .title-second-text{
     margin-top: auto;
     height: 70%;
     width: 15%;
-    border-radius: 25px;
+    border-radius: 15px;
 }
 
 
@@ -592,10 +683,6 @@ div  .title-second-text{
     height:100%;
     border-radius: 25px;
 }
-
-
-
-
 
 
 

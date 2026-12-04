@@ -55,6 +55,16 @@ export function PracticePage(){
     <div className="chatai-block-page-practice"></div>
 
 
-    <div className="input-block-page-practice"></div>
+    <div className="input-block-page-practice">
+        <div className="text-block-input-block-page-practice">
+            <div className="micro-button-text-block-input-block-page-practice">
+                <div></div>
+            </div>
+            <h1>Написать сообщение…</h1>
+        </div>
+        <div className="send-button-input-block-page-practice">
+            <div></div>
+        </div>
+    </div>
     </>);
 }
