@@ -1,6 +1,13 @@
 import '../App.css'
+import {useState} from 'react'
 
 export function PracticePage(){
+    const [inputText, state] = useState("");
+    function InputWords(e){
+        state(e.target.value);
+        console.log(e.target.value);
+    }
+    
     return(<>
     <div className="top-block-page-practice">
         <div className="back-button-page-practice"></div>
@@ -60,7 +67,7 @@ export function PracticePage(){
             <div className="micro-button-text-block-input-block-page-practice">
                 <div></div>
             </div>
-            <h1>Написать сообщение…</h1>
+            <input onChange={InputWords} type="text" value={inputText} placeholder="Написать сообщение…" />
         </div>
         <div className="send-button-input-block-page-practice">
             <div></div>

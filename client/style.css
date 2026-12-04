@@ -444,13 +444,16 @@ div  .title-second-text{
     background: white;
     border-radius: 20px;
 }
-.text-block-input-block-page-practice > h1{
+.text-block-input-block-page-practice > input{
     color: white;
     font-size: 3.5vw;
     word-spacing: 0.5vw;
     letter-spacing: 0.001vw;
-    padding-left: 3vw;
+    margin-left:3vw;
     user-select: none;
+    background: black;
+    height:60%;
+    overflow-y: auto;
 }
 
 
