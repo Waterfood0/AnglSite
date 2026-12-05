@@ -361,7 +361,7 @@ div  .title-second-text{
 
 
 .chatai-block-page-practice{
-    background: green;
+    background: transparent;
     height:80vw;
     width:90%;
     margin-top: 5%;
@@ -373,19 +373,42 @@ div  .title-second-text{
     flex-direction: column;
     gap: 5%;
 }
-.message{
+.chatai-block-page-practice::-webkit-scrollbar{
+    background: transparent; 
+    width: 6px;   
+}
+.chatai-block-page-practice::-webkit-scrollbar-button{
+    display: none;  
+}
+.chatai-block-page-practice::-webkit-scrollbar-thumb{
+    border-radius: 5px;
+    background: black;
+}
+
+.message-ai{
+    align-self: flex-start;
+    background: white;
     max-width: 75%;
     padding: 10px 10px;
     border-radius: 20px;
 }
-.message.ai{
-    align-self: flex-start;
-    background: white;
-}
-.message.user{
+.message-user{
     align-self: flex-end;
     background: blue;
+    margin-right: 2%;
+    max-width: 75%;
+    padding: 15px 15px;
+    border-radius: 20px;
+    
+}
+.message-user > h1{
     color: white;
+    font-size: 4vw;
+    line-height: 1;
+    margin: 0;
+    letter-spacing: 0.001vw;
+    word-spacing: 0.5vw;
+    overflow-wrap: break-word;
 }
 
 
@@ -444,7 +467,7 @@ div  .title-second-text{
     background: white;
     border-radius: 20px;
 }
-.text-block-input-block-page-practice > input{
+.text-block-input-block-page-practice > textarea{
     color: white;
     font-size: 3.5vw;
     word-spacing: 0.5vw;
@@ -454,6 +477,33 @@ div  .title-second-text{
     background: black;
     height:60%;
     overflow-y: auto;
+    resize: none;
+}
+.text-block-input-block-page-practice > textarea::-webkit-scrollbar{
+    width: 6px;
+}
+.text-block-input-block-page-practice > textarea::-webkit-scrollbar-button{
+    display:none;
+}
+.text-block-input-block-page-practice > textarea:focus::-webkit-scrollbar-thumb{
+    width:4px;
+    background: rgb(87, 87, 87);
+    border-radius: 5px;
+    border: 2px solid transparent;
+}
+.text-block-input-block-page-practice > textarea::-webkit-scrollbar-thumb{
+    width:4px;
+    background: transparent;
+    border-radius: 5px;
+    border: 2px solid transparent;
+}
+.text-block-input-block-page-practice > textarea:focus::-webkit-scrollbar-thumb:hover{
+    width:4px;
+    background: rgb(65, 65, 65);
+    border-radius: 5px;
+}
+.text-block-input-block-page-practice > textarea:focus{
+    outline: none;
 }
 
 

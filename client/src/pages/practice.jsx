@@ -1,13 +1,33 @@
 import '../App.css'
 import {useState} from 'react'
 
+/*let data = {
+    sender: "",
+    message: "",
+}; */
 export function PracticePage(){
     const [inputText, state] = useState("");
+    const [messages, mesState] = useState([]);
+    function BuildMessage(sender, text){
+        this.sender = sender;
+        this.message = text;
+        return {sender, text};
+    }
     function InputWords(e){
         state(e.target.value);
-        console.log(e.target.value);
     }
-    
+    function Send(sender){
+        if(!inputText.trim()){ return; }
+        let p = new BuildMessage(sender, inputText);
+        mesState([...messages, p]);
+        console.log(messages);
+        state("")
+    }
+    function ChatAi(){
+        return<>
+            {messages.map((mesData) => <div className="message-user"><h1>{mesData.text}</h1></div>)}
+        </>;
+    }
     return(<>
     <div className="top-block-page-practice">
         <div className="back-button-page-practice"></div>
@@ -59,7 +79,9 @@ export function PracticePage(){
     </div>
 
 
-    <div className="chatai-block-page-practice"></div>
+    <div className="chatai-block-page-practice">
+        <ChatAi/>
+    </div>
 
 
     <div className="input-block-page-practice">
@@ -67,9 +89,9 @@ export function PracticePage(){
             <div className="micro-button-text-block-input-block-page-practice">
                 <div></div>
             </div>
-            <input onChange={InputWords} type="text" value={inputText} placeholder="Написать сообщение…" />
+            <textarea onChange={InputWords} rows="4" cols="20" type="text" value={inputText} placeholder="Написать сообщение…" ></textarea>
         </div>
-        <div className="send-button-input-block-page-practice">
+        <div onClick={() => Send("user")} className="send-button-input-block-page-practice">
             <div></div>
         </div>
     </div>
