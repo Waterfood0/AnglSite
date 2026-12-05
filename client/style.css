@@ -212,21 +212,21 @@ div  .title-second-text{
     margin-bottom: 7%;
 }
 .three-column-layout-first{
-    width: 120px;
-    height: 170px;
+    width: 25vw;
+    height: 35vw;
     background: black;
     margin-left:5%;
     border-radius: 15px;
 }
 .three-column-layout-second{
-    width: 120px;
-    height: 170px;
+    width: 25vw;
+    height: 35vw;
     background: black;
     border-radius: 15px;
 }
 .three-column-layout-third{
-    width: 120px;
-    height: 170px;
+    width: 25vw;
+    height: 35vw;
     background: black;
     margin-right:5%;
     border-radius: 15px;
@@ -363,7 +363,7 @@ div  .title-second-text{
 
 .chatai-block-page-practice{
     background: transparent;
-    height:80vw;
+    max-height:80vw;
     width:90%;
     margin-top: 10%;
     border-radius: 25px;
@@ -385,13 +385,29 @@ div  .title-second-text{
     border-radius: 5px;
     background: black;
 }
+.mesage-block-ai{
+    display:flex;
+    justify-content: start;
+}
 
 .message-ai{
     align-self: flex-start;
-    background: white;
-    max-width: 75%;
-    padding: 10px 10px;
+    background: green;
+    margin-left: 2%;
+    max-width: 60%;
+    padding: 15px 15px;
     border-radius: 20px;
+    margin-bottom:5%;
+}
+.message-ai > h1{
+    color: white;
+    font-size: 4vw;
+    line-height: 1;
+    margin: 0;
+    letter-spacing: 0.001vw;
+    word-spacing: 0.5vw;
+    overflow-wrap: break-word;
+    
 }
 .message-user{
     align-self: flex-end;
@@ -399,8 +415,9 @@ div  .title-second-text{
     margin-right: 2%;
     max-width: 75%;
     padding: 15px 15px;
-    border-radius: 20px;
-    
+    border-radius: 20px 20px 0px 20px;
+    margin-bottom:5%;
+    margin-left:auto;
 }
 .message-user > h1{
     color: white;
@@ -411,7 +428,12 @@ div  .title-second-text{
     word-spacing: 0.5vw;
     overflow-wrap: break-word;
 }
-
+.icon-ai-chatai{
+    background: black;
+    height: 14vw;
+    width: 14vw;
+    border-radius: 8vw;
+}
 
 
 
@@ -480,7 +502,7 @@ div  .title-second-text{
     height: 8vw;
     overflow-y: auto;
     resize: none;
-    padding-top: 4vw;
+    padding-top: 3.5vw;
 }
 .text-block-input-block-page-practice > textarea::-webkit-scrollbar{
     width: 6px;

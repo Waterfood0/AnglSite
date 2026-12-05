@@ -1,13 +1,24 @@
 import '../App.css'
 import {useState} from 'react'
 
+
 /*let data = {
     sender: "",
     message: "",
 }; */
+
+
 export function PracticePage(){
     const [inputText, state] = useState("");
     const [messages, mesState] = useState([]);
+    
+    async function ask(text){
+        let m = await fetch("https://polza.ai/api/v1/chat/completions",{method: "POST", headers:{'Content-Type': 'application/json', 'Authorization': 'Bearer pza_ArgyNHuY4eBSu5ExKKiSMqTZGikOtCif'}, body: JSON.stringify({model: "deepseek/deepseek-v4-pro-0813", messages: [{role:"user", content: text}]})   });
+        const data = await m.json();
+        console.log(data.choices[0].message.content);
+        let aiMes = new BuildMessage("ai", data.choices[0].message.content);
+        mesState((prev) => [...prev, aiMes]);
+    }
     function BuildMessage(sender, text){
         this.sender = sender;
         this.message = text;
@@ -21,11 +32,19 @@ export function PracticePage(){
         let p = new BuildMessage(sender, inputText);
         mesState([...messages, p]);
         console.log(messages);
-        state("")
+        ask(inputText);
+        state("");
     }
     function ChatAi(){
         return<>
-            {messages.map((mesData) => <div className="message-user"><h1>{mesData.text}</h1></div>)}
+            {messages.map((mesData, index) => {return(
+                <div key={index} className="mesage-block-ai">
+                    {mesData.sender === "ai" && <div  className="icon-ai-chatai"></div>}
+                    <div className={`message-${mesData.sender}`}>
+                        <h1>{mesData.text}</h1>
+                    </div>
+                </div>);
+                })}
         </>;
     }
     return(<>
