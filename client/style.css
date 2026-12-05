@@ -302,6 +302,7 @@ div  .title-second-text{
     align-items: center;
     gap:10vw;
     width:90%;
+    margin-top: 5%;
     margin-left: 5%;
     margin-right: 5%;
 }
@@ -364,7 +365,7 @@ div  .title-second-text{
     background: transparent;
     height:80vw;
     width:90%;
-    margin-top: 5%;
+    margin-top: 10%;
     border-radius: 25px;
     margin-left: 5%;
     margin-right: 5%;
@@ -439,7 +440,8 @@ div  .title-second-text{
     border-radius: 15px;
     margin-left: 5%;
     margin-right: 5%;
-    margin-top: 5%;
+    margin-top: 15%;
+    margin-bottom: 25%;
     display: flex;
     align-items: center;
     gap:1vw;
@@ -475,9 +477,10 @@ div  .title-second-text{
     margin-left:3vw;
     user-select: none;
     background: black;
-    height:60%;
+    height: 8vw;
     overflow-y: auto;
     resize: none;
+    padding-top: 4vw;
 }
 .text-block-input-block-page-practice > textarea::-webkit-scrollbar{
     width: 6px;

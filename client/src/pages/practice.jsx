@@ -89,7 +89,7 @@ export function PracticePage(){
             <div className="micro-button-text-block-input-block-page-practice">
                 <div></div>
             </div>
-            <textarea onChange={InputWords} rows="4" cols="20" type="text" value={inputText} placeholder="Написать сообщение…" ></textarea>
+            <textarea onChange={InputWords}  type="text" value={inputText} placeholder="Написать сообщение…" ></textarea>
         </div>
         <div onClick={() => Send("user")} className="send-button-input-block-page-practice">
             <div></div>
